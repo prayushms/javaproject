@@ -1,18 +1,3 @@
-/*
- * Tic Tac Toe Game in Java (Swing GUI)
- * -----------------------------------
- * Features:
- *  - 2-player mode (Player X and Player O)
- *  - Simple 3x3 grid
- *  - Displays winner or draw message
- *  - Reset button to play again
- *
- * How to run:
- * 1. Save as TicTacToe.java
- * 2. Compile: javac TicTacToe.java
- * 3. Run: java TicTacToe
- */
-
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
@@ -150,4 +135,5 @@ public class TicTacToe extends JFrame implements ActionListener {
     public static void main(String[] args) {
         SwingUtilities.invokeLater(TicTacToe::new);
     }
+
 }
